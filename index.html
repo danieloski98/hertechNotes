@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css" />
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="flex-box">
+        <div class="box"></div>
+        <button id="btn" class="button">Change to dark</button>
+        <button id="btn2" class="button">Change to light</button>
+    </div>
+
+    <script>
+        const button = document.querySelector('#btn')
+        button.addEventListener('click', () => {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        })
+
+        const button2 = document.querySelector('#btn2')
+        button2.addEventListener('click', () => {
+            document.documentElement.setAttribute('data-theme', 'light');
+        })
+    </script>
+</body>
+
+</html>

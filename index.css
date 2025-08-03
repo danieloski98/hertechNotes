@@ -1,0 +1,54 @@
+:root {
+    --primary-color: white;
+    --flexDir: column;
+}
+
+[data-theme=dark] {
+    --primary-color: black;
+    --flexDir: row;
+}
+
+body {
+    background-color: var(--primary-color);
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: orange;
+    /* Translation */
+    /* transform: translate(50px, 100px);
+    transform: translateX(50px);
+    transform: translateY(100px); */
+    transform-origin: center center;
+    /* 
+    transform: rotate(45deg);
+
+    transform: scale(1.5);
+    transform: scaleX(0.8) scaleY(1.2);
+
+    transform: skew(10deg, 5deg);
+    transform: skewX(10deg); */
+}
+
+.box:hover {
+    /* transform: rotate(45deg); */
+    transition: transform 0.3s ease-in-out;
+    /* transform: scale(1.5); */
+    transform: perspective(800px) rotateY(45deg);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+    width: 100px;
+    height: 50px;
+}
+
+.flex-box {
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: var(--flexDir);
+}
